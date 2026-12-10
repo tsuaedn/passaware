@@ -1,0 +1,54 @@
+<nav>
+    <a href="/" class="logo">
+        <span>Digital Resilience</span>
+        <span>Strong Passwords</span>
+    </a>
+</nav>
+
+<style>
+    nav {
+        position: fixed;
+
+        top: env(safe-area-inset-top, 0px);
+        left: 50%;
+
+        width: 100%;
+        max-width: 1000px;
+
+        transform: translateX(-50%);
+
+        border-radius: 0 0 1rem 1rem;
+
+        background: color-mix(in srgb, #000 80%, transparent);
+        backdrop-filter: blur(15px);
+
+        padding: 1rem 2rem;
+
+        display: flex;
+        flex-direction: row;
+
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav > a.logo {
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    nav > a.logo > span:nth-child(1) {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    nav > a.logo > span:nth-child(2) {
+        font-size: 0.8rem;
+        font-weight: 300;
+
+        letter-spacing: 0.15rem;
+        text-transform: uppercase;
+    }
+</style>

@@ -14,3 +14,7 @@ section {
 
     padding: var(--padding);
 }
+
+a {
+    color: var(--text-default);
+}

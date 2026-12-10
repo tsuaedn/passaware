@@ -9,6 +9,8 @@
     --accent: #2ee6a6;
     --accent-muted: #1fb386;
 
+    --text-default: #ffffff;
+
     /* Padding */
     --padding: clamp(1.5625rem, 0.2rem + 6vw, 20.25rem);
 }
