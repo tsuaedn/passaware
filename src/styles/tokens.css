@@ -1,0 +1,14 @@
+:root {
+    color-scheme: dark;
+
+    /* Colors */
+    --bg: #070d0d;
+    --border: #1d2f2c;
+    --surface: #0d0d0d;
+
+    --accent: #2ee6a6;
+    --accent-muted: #1fb386;
+
+    /* Padding */
+    --padding: clamp(1.5625rem, 0.2rem + 6vw, 20.25rem);
+}
