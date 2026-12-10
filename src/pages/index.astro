@@ -3,3 +3,26 @@ import Base from "../layouts/Base.astro";
 ---
 
 <Base />
+
+<style>
+    body {
+        --grid-size: 44px;
+        --glow: color-mix(in srgb, var(--accent) 14%, transparent);
+
+        background-color: var(--bg);
+        background-image:
+            linear-gradient(var(--border) 1px, transparent 1px),
+            linear-gradient(90deg, var(--border) 1px, transparent 1px);
+        background-size: var(--grid-size) var(--grid-size);
+    }
+
+    body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background:
+            radial-gradient(60% 50% at 50% 0, var(--glow), transparent 70%),
+            linear-gradient(transparent 40%, var(--bg) 100%);
+    }
+</style>
