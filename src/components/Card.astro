@@ -1,0 +1,88 @@
+---
+interface Props {
+    category: string;
+    stat: string;
+    title: string;
+    description: string;
+    source: string;
+    sourceUrl: string;
+}
+
+const { category, stat, title, description, source, sourceUrl } = Astro.props;
+---
+
+<article class="card">
+    <span class="category">{category}</span>
+
+    <span class="stat">{stat}</span>
+
+    <h3>{title}</h3>
+
+    <p>{description}</p>
+
+    <a href={sourceUrl} target="_blank" rel="noopener noreferrer">
+        Source: {source} →
+    </a>
+</article>
+
+<style>
+    .card {
+        display: flex;
+        flex-direction: column;
+
+        gap: 1rem;
+        padding: 1.5rem;
+
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+    }
+
+    .card:hover {
+        scale: 1.05;
+        border: 1px solid var(--accent);
+    }
+
+    .category {
+        text-transform: uppercase;
+        color: var(--text-muted);
+
+        font-weight: bold;
+        font-size: 0.8rem;
+    }
+
+    .card:hover .category {
+        color: var(--accent);
+    }
+
+    .stat {
+        font-size: 2.5rem;
+        font-weight: 700;
+        letter-spacing: -0.05em;
+        color: transparent;
+        text-shadow: 0 0 0 var(--accent);
+    }
+
+    h3 {
+        font-size: 1.1rem;
+        line-height: 1.4;
+    }
+
+    p {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        line-height: 1.7;
+    }
+
+    a {
+        margin-top: auto;
+        font-size: 0.875rem;
+
+        color: var(--accent);
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
