@@ -1,55 +1,55 @@
 *,
 *::before,
 *::after {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	-webkit-tap-highlight-color: transparent;
 }
 
 html {
-    -webkit-text-size-adjust: 100%;
-    scroll-behavior: smooth;
+	-webkit-text-size-adjust: 100%;
+	scroll-behavior: smooth;
 }
 
 a {
-    text-decoration: none;
+	text-decoration: none;
 }
 
 :root {
-    color-scheme: dark;
+	color-scheme: dark;
 
-    --bg: #070d0d;
-    --border: #1d2f2c;
-    --surface: #0d0d0d;
+	--bg: #070d0d;
+	--border: #1d2f2c;
+	--surface: #0d0d0d;
 
-    --accent: #2ee6a6;
-    --accent-muted: #1fb386;
+	--accent: #2ee6a6;
+	--accent-muted: #1fb386;
 
-    --text-default: #ffffff;
+	--text-default: #ffffff;
 
-    --padding: clamp(1.5625rem, 0.2rem + 6vw, 20.25rem);
+	--padding: clamp(1.5625rem, 0.2rem + 6vw, 20.25rem);
 }
 
 body {
-    background-color: var(--bg);
+	background-color: var(--bg);
 }
 
 section {
-    width: 100%;
-    max-width: 1000px;
-    height: 100vh;
+	width: 100%;
+	max-width: 1000px;
+	height: 100vh;
 
-    display: flex;
-    flex-direction: column;
+	display: flex;
+	flex-direction: column;
 
-    justify-content: center;
-    align-items: center;
+	justify-content: center;
+	align-items: center;
 
-    padding: var(--padding);
-    margin: 0 auto;
+	padding: var(--padding);
+	margin: 0 auto;
 }
 
 a {
-    color: var(--text-default);
+	color: var(--text-default);
 }

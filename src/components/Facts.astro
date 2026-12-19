@@ -86,35 +86,58 @@ const insights = [
 ---
 
 <section class="facts">
-    <h2>Why it matters, and what's happening now</h2>
-    <p>Research and headlines from 2026.</p>
+    <div class="container">
+        <h2>Why it matters, and what's happening now</h2>
+        <p>Research and headlines from 2026.</p>
+    </div>
 
     <div class="grid">
         {insights.map((insight) => (
             <Card {...insight} />
         ))}
     </div>
+
+    <dev class="cp">
+        <div class="container">
+            <h2>The most common passwords of 2026</h2>
+            <p>From NordPass’s analysis of leaked data, by number of recorded occurrences.</p>
+        </div>
+
+        <ol>
+            <li><span class="password">123456</span><span class="count">7,234,326</span></li>
+            <li><span class="password">admin</span><span class="count">4,455,221</span></li>
+            <li><span class="password">12345678</span><span class="count">2,953,492</span></li>
+            <li><span class="password">123456789</span><span class="count">1,888,014</span></li>
+            <li><span class="password">1234</span><span class="count">1,879,782</span></li>
+            <li><span class="password">12345</span><span class="count">1,293,228</span></li>
+            <li><span class="password">password</span><span class="count">1,245,586</span></li>
+            <li><span class="password">Aa123456</span><span class="count">522,373</span></li>
+            <li><span class="password">Pass@123</span><span class="count">518,404</span></li>
+            <li><span class="password">1234567890</span><span class="count">512,553</span></li>
+        </ol>
+    </dev>
 </section>
 
 <style>
     section.facts {
         justify-content: flex-start;
         align-items: flex-start;
+
         height: auto;
+        gap: 5rem;
     }
 
-    section.facts > h2 {
+    section.facts > .container > h2 {
         font-size: 2rem;
     }
 
-    section.facts > p {
+    section.facts > .container > p {
         font-size: 1rem;
         color: oklch(from var(--text-default) l c h / 0.8);
     }
 
     section.facts > .grid {
         width: 100%;
-        margin-top: 2rem;
 
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
@@ -131,4 +154,72 @@ const insights = [
     section.facts > .grid:hover > :global(article):not(:hover) {
         opacity: 0.25;
     }
+
+    section.facts > .cp {
+        width: 100%;
+
+        background-color: var(--bg);
+
+        border: 1px solid var(--border);
+        border-radius: 2.5rem;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        padding: 2rem;
+        gap: 2rem;
+    }
+
+    section.facts > .cp > > .container > h2 {
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    section.facts > .cp > .container > p {
+        color: oklch(from var(--text-default) l c h / .8);
+    }
+
+    section.facts > .cp > ol {
+        width: 100%;
+        position: relative;
+        list-style: none;
+
+        display: grid;
+        gap: .5rem;
+        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    }
+
+    section.facts > .cp > ol > li {
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+
+        justify-content: space-between;
+        align-items: center;
+
+        font-size: 1rem;
+
+        background-color: oklch(from var(--accent-muted) .6 c h);
+
+        border-radius: .5rem;
+        padding: .5rem 1rem;
+    }
+
+    section.facts > .cp > ol > li > span:nth-child(1) {
+        width: 100%;
+
+        font-size: 1.1rem;
+        font-weight: bold;
+    }
+
+    section.facts > .cp > ol > li > span:nth-child(2) {
+        font-weight: 300;
+        font-size: 0.9rem;
+        color: oklch(from var(--text-default) l c h);
+    }
+
 </style>
