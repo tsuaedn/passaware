@@ -85,7 +85,7 @@ const insights = [
 ];
 ---
 
-<section class="facts">
+<section class="facts" id="Insights">
   <div class="container">
     <h2>Why it matters, and what's happening now</h2>
     <p>Research and headlines from 2026.</p>
@@ -149,6 +149,29 @@ const insights = [
       </li>
     </ol>
   </dev>
+
+  <div class="point">
+    <h2>What this means for you?</h2>
+
+    <ul>
+      <li>
+        Passwords still matter. Even when attackers get in through a software
+        flaw, stolen credentials help them spread and profit.
+      </li>
+      <li>
+        Uniqueness beats cleverness. A leaked password reused elsewhere puts
+        every linked account at risk.
+      </li>
+      <li>
+        Move to passkeys where offered. They resist phishing and can’t be
+        guessed or reused.
+      </li>
+      <li>
+        Keep devices and apps updated. Patching closes the door that is now the
+        most common way in.
+      </li>
+    </ul>
+  </div>
 </section>
 
 <style>
@@ -253,5 +276,41 @@ const insights = [
     font-weight: 300;
     font-size: 0.9rem;
     color: oklch(from var(--text-default) l c h);
+  }
+
+  section.facts > .point {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    background-color: oklch(from var(--accent) l c h / 0.2);
+    border: 1px solid var(--accent);
+    border-radius: 1rem;
+
+    padding: 2rem;
+    gap: 0.5rem;
+  }
+
+  section.facts > .point > h2 {
+    font-size: 2rem;
+  }
+
+  section.facts > .point > ul {
+    margin-left: 0.5rem;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 0.4rem;
+  }
+
+  section.facts > .point > ul > li {
+    font-size: 1.2rem;
+    font-weight: 300;
   }
 </style>

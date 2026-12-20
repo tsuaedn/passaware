@@ -2,33 +2,35 @@
 import Base from "../layouts/Base.astro";
 import Hero from "../components/Hero.astro";
 import Facts from "../components/Facts.astro";
+import Nav from "../components/Nav.astro";
 ---
 
 <Base>
-    <Hero />
-    <Facts />
+  <Nav />
+  <Hero />
+  <Facts />
 </Base>
 
 <style>
-    body {
-        --grid-size: 44px;
-        --glow: color-mix(in srgb, var(--accent) 14%, transparent);
+  body {
+    --grid-size: 44px;
+    --glow: color-mix(in srgb, var(--accent) 14%, transparent);
 
-        background-color: var(--bg);
-        background-image:
-            linear-gradient(var(--border) 1px, transparent 1px),
-            linear-gradient(90deg, var(--border) 1px, transparent 1px);
-        background-size: var(--grid-size) var(--grid-size);
-    }
+    background-color: var(--bg);
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: var(--grid-size) var(--grid-size);
+  }
 
-    body::after {
-        z-index: -1;
-        content: "";
-        position: fixed;
-        inset: 0;
-        pointer-events: none;
-        background:
-            radial-gradient(60% 50% at 50% 0, var(--glow), transparent 70%),
-            linear-gradient(transparent 40%, var(--bg) 100%);
-    }
+  body::after {
+    z-index: -1;
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(60% 50% at 50% 0, var(--glow), transparent 70%),
+      linear-gradient(transparent 40%, var(--bg) 100%);
+  }
 </style>
