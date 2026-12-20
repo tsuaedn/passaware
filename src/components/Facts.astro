@@ -2,224 +2,256 @@
 import Card from "./Card.astro";
 
 const insights = [
-    {
-        category: "Key stat",
-        stat: "39%",
-        title: "Stolen credentials in the attack chain",
-        description:
-            "Verizon's 2026 breach report shows stolen credentials still feature in about 39% of attack chains, helping intruders move around and cash in after they get inside.",
-        source: "SpyCloud analysis of the DBIR",
-        sourceUrl:
-            "https://spycloud.com/blog/top-takeaways-from-the-2026-verizon-data-breach-investigations-report/",
-    },
-    {
-        category: "Key stat",
-        stat: "73%",
-        title: "Ransomware and leaked logins go together",
-        description:
-            "Most ransomware victims investigated had an infostealer infection or a credential leak tied to them within the year before the attack.",
-        source: "Descope on the 2026 DBIR",
-        sourceUrl: "https://www.descope.com/blog/post/verizon-dbir-2026",
-    },
-    {
-        category: "News · Nov 2026",
-        stat: "#1",
-        title: '"123456" tops the list again',
-        description:
-            "NordPass's eighth annual report, based on leaks from Sept 2025 to Sept 2026, puts 123456 first for the seventh time in eight years. " +
-            '"admin" and "12345678" follow.',
-        source: "The Register",
-        sourceUrl:
-            "https://www.theregister.com/security/2026/11/16/123456-has-been-the-worlds-most-popular-password-for-7-out-of-the-last-8-years/",
-    },
-    {
-        category: "News · May 2026",
-        stat: "31%",
-        title: "Software flaws overtake stolen passwords",
-        description:
-            "For the first time in 19 years, Verizon's DBIR ranks vulnerability exploitation (31%) above credential abuse (13%) as the top way into a breach. Patching and strong credentials both matter.",
-        source: "Verizon",
-        sourceUrl:
-            "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
-    },
-    {
-        category: "Key stat",
-        stat: "62%",
-        title: "People are part of most breaches",
-        description:
-            "The 2026 DBIR found a human element in 62% of breaches, and phishing aimed at mobile devices succeeded more often than email phishing.",
-        source: "SecurityWeek",
-        sourceUrl:
-            "https://www.securityweek.com/verizon-dbir-2026-vulnerability-exploitation-overtakes-credential-theft-as-top-breach-vector/",
-    },
-    {
-        category: "Trend · Oct 2026",
-        stat: "7B",
-        title: "Passkeys go mainstream",
-        description:
-            "The FIDO Alliance estimates about 7 billion passkeys are now in use, up from roughly 5 billion in May, and reports passkeys are moving from rollout to everyday use.",
-        source: "FIDO Alliance",
-        sourceUrl:
-            "https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication/",
-    },
-    {
-        category: "Trend · May 2026",
-        stat: "75%",
-        title: "Most people have tried a passkey",
-        description:
-            "A survey of 11,000 consumers found 90% are familiar with passkeys and 75% have turned them on for at least one account, yet passwords are still causing real harm.",
-        source: "FIDO Alliance",
-        sourceUrl:
-            "https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/",
-    },
-    {
-        category: "Trend · Nov 2026",
-        stat: "🎮",
-        title: "Fandoms make terrible passwords",
-        description:
-            "NordPass notes that favourite players, games and pop culture references keep showing up in leaked passwords, and sports-related ones are used the most.",
-        source: "TechRadar",
-        sourceUrl:
-            "https://techradar.com/pro/security/the-worlds-most-popular-passwords-for-2026-have-been-revealed-and-unsurprisingly-theyre-all-pretty-bad",
-    },
+  {
+    category: "Key stat",
+    stat: "39%",
+    title: "Stolen credentials in the attack chain",
+    description:
+      "Verizon's 2026 breach report shows stolen credentials still feature in about 39% of attack chains, helping intruders move around and cash in after they get inside.",
+    source: "SpyCloud analysis of the DBIR",
+    sourceUrl:
+      "https://spycloud.com/blog/top-takeaways-from-the-2026-verizon-data-breach-investigations-report/",
+  },
+  {
+    category: "Key stat",
+    stat: "73%",
+    title: "Ransomware and leaked logins go together",
+    description:
+      "Most ransomware victims investigated had an infostealer infection or a credential leak tied to them within the year before the attack.",
+    source: "Descope on the 2026 DBIR",
+    sourceUrl: "https://www.descope.com/blog/post/verizon-dbir-2026",
+  },
+  {
+    category: "News · Nov 2026",
+    stat: "#1",
+    title: '"123456" tops the list again',
+    description:
+      "NordPass's eighth annual report, based on leaks from Sept 2025 to Sept 2026, puts 123456 first for the seventh time in eight years. " +
+      '"admin" and "12345678" follow.',
+    source: "The Register",
+    sourceUrl:
+      "https://www.theregister.com/security/2026/11/16/123456-has-been-the-worlds-most-popular-password-for-7-out-of-the-last-8-years/",
+  },
+  {
+    category: "News · May 2026",
+    stat: "31%",
+    title: "Software flaws overtake stolen passwords",
+    description:
+      "For the first time in 19 years, Verizon's DBIR ranks vulnerability exploitation (31%) above credential abuse (13%) as the top way into a breach. Patching and strong credentials both matter.",
+    source: "Verizon",
+    sourceUrl:
+      "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+  },
+  {
+    category: "Key stat",
+    stat: "62%",
+    title: "People are part of most breaches",
+    description:
+      "The 2026 DBIR found a human element in 62% of breaches, and phishing aimed at mobile devices succeeded more often than email phishing.",
+    source: "SecurityWeek",
+    sourceUrl:
+      "https://www.securityweek.com/verizon-dbir-2026-vulnerability-exploitation-overtakes-credential-theft-as-top-breach-vector/",
+  },
+  {
+    category: "Trend · Oct 2026",
+    stat: "7B",
+    title: "Passkeys go mainstream",
+    description:
+      "The FIDO Alliance estimates about 7 billion passkeys are now in use, up from roughly 5 billion in May, and reports passkeys are moving from rollout to everyday use.",
+    source: "FIDO Alliance",
+    sourceUrl:
+      "https://fidoalliance.org/7-billion-passkeys-and-counting-the-next-chapter-of-passwordless-authentication/",
+  },
+  {
+    category: "Trend · May 2026",
+    stat: "75%",
+    title: "Most people have tried a passkey",
+    description:
+      "A survey of 11,000 consumers found 90% are familiar with passkeys and 75% have turned them on for at least one account, yet passwords are still causing real harm.",
+    source: "FIDO Alliance",
+    sourceUrl:
+      "https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/",
+  },
+  {
+    category: "Trend · Nov 2026",
+    stat: "🎮",
+    title: "Fandoms make terrible passwords",
+    description:
+      "NordPass notes that favourite players, games and pop culture references keep showing up in leaked passwords, and sports-related ones are used the most.",
+    source: "TechRadar",
+    sourceUrl:
+      "https://techradar.com/pro/security/the-worlds-most-popular-passwords-for-2026-have-been-revealed-and-unsurprisingly-theyre-all-pretty-bad",
+  },
 ];
 ---
 
 <section class="facts">
+  <div class="container">
+    <h2>Why it matters, and what's happening now</h2>
+    <p>Research and headlines from 2026.</p>
+  </div>
+
+  <div class="grid">
+    {insights.map((insight) => (
+      <Card {...insight} />
+    ))}
+  </div>
+
+  <dev class="cp">
     <div class="container">
-        <h2>Why it matters, and what's happening now</h2>
-        <p>Research and headlines from 2026.</p>
+      <h2>The most common passwords of 2026</h2>
+      <p>
+        From NordPass’s analysis of leaked data, by number of recorded
+        occurrences.
+      </p>
     </div>
 
-    <div class="grid">
-        {insights.map((insight) => (
-            <Card {...insight} />
-        ))}
-    </div>
-
-    <dev class="cp">
-        <div class="container">
-            <h2>The most common passwords of 2026</h2>
-            <p>From NordPass’s analysis of leaked data, by number of recorded occurrences.</p>
-        </div>
-
-        <ol>
-            <li><span class="password">123456</span><span class="count">7,234,326</span></li>
-            <li><span class="password">admin</span><span class="count">4,455,221</span></li>
-            <li><span class="password">12345678</span><span class="count">2,953,492</span></li>
-            <li><span class="password">123456789</span><span class="count">1,888,014</span></li>
-            <li><span class="password">1234</span><span class="count">1,879,782</span></li>
-            <li><span class="password">12345</span><span class="count">1,293,228</span></li>
-            <li><span class="password">password</span><span class="count">1,245,586</span></li>
-            <li><span class="password">Aa123456</span><span class="count">522,373</span></li>
-            <li><span class="password">Pass@123</span><span class="count">518,404</span></li>
-            <li><span class="password">1234567890</span><span class="count">512,553</span></li>
-        </ol>
-    </dev>
+    <ol>
+      <li>
+        <span class="password">123456</span>
+        <span class="count">7,234,326</span>
+      </li>
+      <li>
+        <span class="password">admin</span>
+        <span class="count">4,455,221</span>
+      </li>
+      <li>
+        <span class="password">12345678</span>
+        <span class="count">2,953,492</span>
+      </li>
+      <li>
+        <span class="password">123456789</span>
+        <span class="count">1,888,014</span>
+      </li>
+      <li>
+        <span class="password">1234</span>
+        <span class="count">1,879,782</span>
+      </li>
+      <li>
+        <span class="password">12345</span>
+        <span class="count">1,293,228</span>
+      </li>
+      <li>
+        <span class="password">password</span>
+        <span class="count">1,245,586</span>
+      </li>
+      <li>
+        <span class="password">Aa123456</span>
+        <span class="count">522,373</span>
+      </li>
+      <li>
+        <span class="password">Pass@123</span>
+        <span class="count">518,404</span>
+      </li>
+      <li>
+        <span class="password">1234567890</span>
+        <span class="count">512,553</span>
+      </li>
+    </ol>
+  </dev>
 </section>
 
 <style>
-    section.facts {
-        justify-content: flex-start;
-        align-items: flex-start;
+  section.facts {
+    justify-content: flex-start;
+    align-items: flex-start;
 
-        height: auto;
-        gap: 5rem;
-    }
+    height: auto;
+    gap: 5rem;
+  }
 
-    section.facts > .container > h2 {
-        font-size: 2rem;
-    }
+  section.facts > .container > h2 {
+    font-size: 2rem;
+  }
 
-    section.facts > .container > p {
-        font-size: 1rem;
-        color: oklch(from var(--text-default) l c h / 0.8);
-    }
+  section.facts > .container > p {
+    font-size: 1rem;
+    color: oklch(from var(--text-default) l c h / 0.8);
+  }
 
-    section.facts > .grid {
-        width: 100%;
+  section.facts > .grid {
+    width: 100%;
 
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
 
-        pointer-events: none;
-        gap: 14px;
-    }
+    pointer-events: none;
+    gap: 14px;
+  }
 
-    section.facts > .grid > :global(article) {
-        transition: 0.3s ease-out;
-        pointer-events: all;
-    }
+  section.facts > .grid > :global(article) {
+    transition: 0.3s ease-out;
+    pointer-events: all;
+  }
 
-    section.facts > .grid:hover > :global(article):not(:hover) {
-        opacity: 0.25;
-    }
+  section.facts > .grid:hover > :global(article):not(:hover) {
+    opacity: 0.25;
+  }
 
-    section.facts > .cp {
-        width: 100%;
+  section.facts > .cp {
+    width: 100%;
 
-        background-color: var(--bg);
+    background-color: var(--bg);
 
-        border: 1px solid var(--border);
-        border-radius: 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: 2.5rem;
 
-        display: flex;
-        flex-direction: column;
+    display: flex;
+    flex-direction: column;
 
-        justify-content: flex-start;
-        align-items: flex-start;
+    justify-content: flex-start;
+    align-items: flex-start;
 
-        padding: 2rem;
-        gap: 2rem;
-    }
+    padding: 2rem;
+    gap: 2rem;
+  }
 
-    section.facts > .cp > > .container > h2 {
-        font-size: 2rem;
-        font-weight: bold;
-    }
+  section.facts > .cp > .container > h2 {
+    font-size: 2rem;
+    font-weight: bold;
+  }
 
-    section.facts > .cp > .container > p {
-        color: oklch(from var(--text-default) l c h / .8);
-    }
+  section.facts > .cp > .container > p {
+    color: oklch(from var(--text-default) l c h / 0.8);
+  }
 
-    section.facts > .cp > ol {
-        width: 100%;
-        position: relative;
-        list-style: none;
+  section.facts > .cp > ol {
+    width: 100%;
+    position: relative;
+    list-style: none;
 
-        display: grid;
-        gap: .5rem;
-        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-    }
+    display: grid;
+    gap: 0.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  }
 
-    section.facts > .cp > ol > li {
-        width: 100%;
+  section.facts > .cp > ol > li {
+    width: 100%;
 
-        display: flex;
-        flex-direction: row;
+    display: flex;
+    flex-direction: row;
 
-        justify-content: space-between;
-        align-items: center;
+    justify-content: space-between;
+    align-items: center;
 
-        font-size: 1rem;
+    font-size: 1rem;
 
-        background-color: oklch(from var(--accent-muted) .6 c h);
+    background-color: oklch(from var(--accent-muted) 0.6 c h);
 
-        border-radius: .5rem;
-        padding: .5rem 1rem;
-    }
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+  }
 
-    section.facts > .cp > ol > li > span:nth-child(1) {
-        width: 100%;
+  section.facts > .cp > ol > li > span:nth-child(1) {
+    width: 100%;
 
-        font-size: 1.1rem;
-        font-weight: bold;
-    }
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
 
-    section.facts > .cp > ol > li > span:nth-child(2) {
-        font-weight: 300;
-        font-size: 0.9rem;
-        color: oklch(from var(--text-default) l c h);
-    }
-
+  section.facts > .cp > ol > li > span:nth-child(2) {
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: oklch(from var(--text-default) l c h);
+  }
 </style>
