@@ -22,13 +22,21 @@ a {
 	color-scheme: dark;
 
 	--bg: #070d0d;
-	--border: #1d2f2c;
 	--surface: #0d0d0d;
+	--border: #1d2f2c;
 
 	--accent: #2ee6a6;
 	--accent-muted: #1fb386;
+	--accent-alt: #4cb8ff;
+
+	--bad: #ff5470;
+	--warn: #ffb23e;
 
 	--text-default: #ffffff;
+	--text-muted: #8aa39d;
+
+	--grid-size: 44px;
+	--glow: color-mix(in srgb, var(--accent) 14%, transparent);
 
 	--padding: clamp(1.5625rem, 0.2rem + 6vw, 20.25rem);
 }

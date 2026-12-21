@@ -8,11 +8,15 @@
 
   <ul class="links">
     <li class="active">
-      <a href="#Insights">Insights</a>
+      <a href="#Test" id="testLink">
+        Test
+      </a>
     </li>
 
     <li>
-      <a href="#Myths">Myths</a>
+      <a href="#Insights" id="insightsLink">
+        Insights
+      </a>
     </li>
   </ul>
 </nav>
@@ -118,3 +122,28 @@
     color: var(--bg);
   }
 </style>
+
+<script>
+  const sections = document.querySelectorAll<HTMLElement>("[data-section]");
+
+  function updateActiveLink() {
+    let current: HTMLElement | undefined;
+
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top <= 100) current = section;
+    }
+
+    const atBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 2;
+    if (atBottom) current = sections[sections.length - 1];
+
+    for (const section of sections) {
+      const link = document.getElementById(`${section.dataset.section}Link`);
+      link?.parentElement?.classList.toggle("active", section === current);
+    }
+  }
+
+  window.addEventListener("scroll", updateActiveLink, { passive: true });
+  updateActiveLink();
+</script>
